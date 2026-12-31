@@ -9,7 +9,7 @@ Replays
 Rounds in 40 Lines, Blitz, Marathon and Versus are recorded. Go through them piece by piece or at any speed, stop where it went wrong and play on from there yourself. Export and import replays as open JSON files.
 
 Replays from TETR.IO
-Import your .ttr and .ttrm files from 40 Lines, Blitz and Tetra League, go through them piece by piece and play on from any moment. Quick Play is not supported.
+Import your .ttr and .ttrm files from 40 Lines, Blitz and Tetra League, go through them piece by piece and play on from any moment.
 
 Zen
 Play without an end and without pressure. Your level rises with every point, has no limit and is never lost. You choose the speed, and it always stays the same.
