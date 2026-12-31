@@ -4,11 +4,13 @@ A block puzzle trainer for Android.
 
 Every "block puzzle" I tried on Android had something that bugged me: ads, always online, odd controls or a piece order that felt wrong. So I made my own. It works offline, uses the standard 7-bag and rotation rules, and has a training mode for learning the basics and openers. You can also pick up a TETR.IO replay at any piece and play on from there.
 
-<p>
-  <img src="https://github.com/MaxKax/tetra-zen/releases/download/v2.0-beta28/replay.gif" width="24%" alt="A replay is rewound and played on from an earlier piece">
-  <img src="https://github.com/MaxKax/tetra-zen/releases/download/v2.0-beta28/2.png" width="24%" alt="Training: building an opener step by step">
-  <img src="https://github.com/MaxKax/tetra-zen/releases/download/v2.0-beta28/4.png" width="24%" alt="Versus against the computer">
-  <img src="https://github.com/MaxKax/tetra-zen/releases/download/v2.0-beta28/5.png" width="24%" alt="Zen mode">
+<p align="center">
+  <img src="https://github.com/MaxKax/tetra-zen/releases/download/v2.0-beta28/replay.gif" width="280" alt="A replay is rewound and played on from an earlier piece">
+</p>
+<p align="center">
+  <img src="https://github.com/MaxKax/tetra-zen/releases/download/v2.0-beta28/2.png" width="30%" alt="Training: building an opener step by step">
+  <img src="https://github.com/MaxKax/tetra-zen/releases/download/v2.0-beta28/4.png" width="30%" alt="Versus against the computer">
+  <img src="https://github.com/MaxKax/tetra-zen/releases/download/v2.0-beta28/5.png" width="30%" alt="Zen mode">
 </p>
 
 - Lessons for movement, T-spins and openers. First you put each piece on its mark, then you build the opener from memory, mirrored too if you like
