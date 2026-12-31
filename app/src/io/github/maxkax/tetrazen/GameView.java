@@ -90,7 +90,7 @@ final class GameView extends View implements Game.Listener, TouchGestures.Target
     float speed = 1;
 
     /** Space below the board for the replay controls in dp. */
-    float footerDp = 76;
+    float footerDp = 92;
 
     private String[] names = {"", ""};
     private int[] wins = {0, 0};
@@ -348,15 +348,17 @@ final class GameView extends View implements Game.Listener, TouchGestures.Target
             gx = fx + 10 * cell + 8 * dp;
             gy = fy - height + 22 * dp + gz * Board.VISIBLE_ROWS;
         }
-        float ty = h - Math.max(bottom, 12 * dp) - 62 * dp,
-                tb = Math.min(92 * dp, (w - 48 * dp) / 4),
-                l = 8 * dp;
-        rects[T_180].set(w / 2f - l / 2 - tb, ty, w / 2f - l / 2, ty + 58 * dp);
-        rects[T_HOLD].set(w / 2f + l / 2, ty, w / 2f + l / 2 + tb, ty + 58 * dp);
+        float bh = 72 * dp,
+                tb = Math.min(116 * dp, (w - 48 * dp) / (e.arrows ? 4 : 2)),
+                l = 8 * dp,
+                lowest = h - Math.max(bottom, 12 * dp) - bh - 12 * dp;
+        // Halfway up to the board, but still in reach of the thumbs.
+        float ty = lowest - Math.max(0, Math.min(40 * dp, (lowest - fy - 8 * dp) / 2));
+        rects[T_180].set(w / 2f - l / 2 - tb, ty, w / 2f - l / 2, ty + bh);
+        rects[T_HOLD].set(w / 2f + l / 2, ty, w / 2f + l / 2 + tb, ty + bh);
         if (e.arrows) {
-            rects[T_LEFT].set(w / 2f - l * 1.5f - 2 * tb, ty, w / 2f - l * 1.5f - tb, ty + 58 * dp);
-            rects[T_RIGHT].set(
-                    w / 2f + l * 1.5f + tb, ty, w / 2f + l * 1.5f + 2 * tb, ty + 58 * dp);
+            rects[T_LEFT].set(w / 2f - l * 1.5f - 2 * tb, ty, w / 2f - l * 1.5f - tb, ty + bh);
+            rects[T_RIGHT].set(w / 2f + l * 1.5f + tb, ty, w / 2f + l * 1.5f + 2 * tb, ty + bh);
         } else {
             rects[T_LEFT].setEmpty();
             rects[T_RIGHT].setEmpty();
@@ -990,12 +992,12 @@ final class GameView extends View implements Game.Listener, TouchGestures.Target
             }
             int f = disabled ? 0xFF7A8191 : on ? BaseActivity.ACCENT : TEXT;
             if (t == T_180 || t == T_HOLD) {
-                icon(c, t, r.centerX(), r.top + 20 * dp, f);
+                icon(c, t, r.centerX(), r.top + 25 * dp, f);
                 text(
                         t == T_180 ? "180°" : "HOLD",
                         r.centerX(),
-                        r.bottom - 9 * dp,
-                        14,
+                        r.bottom - 11 * dp,
+                        17,
                         f,
                         Canvas2D.CENTERED);
             } else {
@@ -1011,6 +1013,8 @@ final class GameView extends View implements Game.Listener, TouchGestures.Target
     }
 
     private void icon(Canvas c, int t, float x, float y, int color) {
+        c.save();
+        c.scale(1.25f, 1.25f, x, y);
         p.setStyle(Paint.Style.STROKE);
         p.setStrokeWidth(2.2f * dp);
         p.setStrokeCap(Paint.Cap.ROUND);
@@ -1030,5 +1034,6 @@ final class GameView extends View implements Game.Listener, TouchGestures.Target
             c.drawLine(x + g, y + 8 * dp, x + g, y + dp, p);
         }
         p.setStyle(Paint.Style.FILL);
+        c.restore();
     }
 }
