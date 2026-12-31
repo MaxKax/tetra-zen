@@ -23,13 +23,6 @@ Every "block puzzle" I tried on Android had something that bugged me: ads, alway
 
 Get the APK from [Releases](https://github.com/MaxKax/tetra-zen/releases). It needs Android 11 or newer. It's still a beta, so tell me if something breaks.
 
-## Not done yet
-
-- LAN games pass their tests, but I haven't played one between two real phones yet
-- Controller support is there, but not tested with a real controller
-- The TETR.IO import is checked against real league matches, for 40 Lines and Blitz I'm still missing real files
-- Only a few openers so far
-
 ## Build
 
 Plain Java, no Gradle and no libraries. You need JDK 11 or newer, Python 3 and an Android SDK with `platforms;android-36` and `build-tools;36.0.0`.
