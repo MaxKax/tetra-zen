@@ -1,0 +1,154 @@
+id: tspin
+group: tspin
+title.en: T-spins
+title.de: T-Spins
+
+text.en: A T-spin is a T that is rotated into its place as the very last move. It counts when at least three of the four corners around the center of the T are filled.
+text.de: Ein T-Spin ist ein T, das als allerletzte Bewegung an seinen Platz gedreht wird. Er zählt, wenn mindestens drei der vier Ecken um die Mitte des T belegt sind.
+picture
+##........
+#TTT######
+##T#######
+end
+text.en: The reward is worth it: a T-spin double gives 1200 points, more than a clear of four lines, and uses only two.
+text.de: Das lohnt sich: Ein T-Spin Double bringt 1200 Punkte, mehr als vier Reihen auf einmal, und verbraucht nur zwei.
+text.en: How to do it: soft drop the T next to the overhang, then rotate it under. Do not move it afterwards and do not hard drop from above.
+text.de: So geht es: Lass das T mit Soft Drop neben den Überhang sinken und drehe es dann darunter. Danach nicht mehr bewegen und nicht von oben fallen lassen.
+text.en: If only one of the two corners on the pointing side is filled, it is a mini T-spin and scores less. A T-spin triple clears three lines and relies on the last wall kick.
+text.de: Ist auf der Seite der Spitze nur eine der beiden Ecken belegt, ist es ein Mini-T-Spin mit weniger Punkten. Ein T-Spin Triple räumt drei Reihen und nutzt den letzten Wandkick.
+picture
+##........
+#.........
+#T########
+#TT#######
+#T########
+end
+source: https://harddrop.com/wiki/T-Spin_Guide
+
+course
+title.en: Double
+title.de: Double
+phase
+text.en: Soft drop the T upright into the slot, then rotate it under the overhang.
+text.de: T hochkant mit Soft Drop in den Schacht, dann unter den Überhang drehen.
+start
+##........
+#...######
+##.#######
+end
+queue: T
+target
+##........
+#TTT######
+##T#######
+end
+clear: T-SPIN DOUBLE
+phase
+text.en: Build the overhang yourself: Z upright at the left edge, then the T.
+text.de: Baue den Überhang selbst: Z hochkant an den linken Rand, dann das T.
+start
+....######
+##.#######
+end
+queue: ZT
+target
+.Z........
+ZZ........
+ZTTT######
+##T#######
+end
+clear: T-SPIN DOUBLE
+
+course
+title.en: Single
+title.de: Single
+phase
+text.en: The same spin, but only one line is complete.
+text.de: Dieselbe Drehung, aber nur eine Reihe ist vollständig.
+start
+##........
+#...######
+##.######.
+end
+queue: T
+target
+##........
+#TTT######
+##T######.
+end
+clear: T-SPIN SINGLE
+phase
+text.en: T comes first. Hold it, place the Z, then spin.
+text.de: Das T kommt zuerst. Ins Hold damit, Z legen, dann drehen.
+start
+....######
+##.######.
+end
+queue: TZ
+target
+.Z........
+ZZ........
+ZTTT######
+##T######.
+end
+clear: T-SPIN SINGLE
+
+course
+title.en: Mini
+title.de: Mini
+phase
+text.en: Drop the T upright, then rotate it flat under the overhang.
+text.de: T hochkant fallen lassen, dann flach unter den Überhang drehen.
+start
+#.........
+...#######
+#.#.......
+end
+queue: T
+target
+#T........
+TTT#######
+#.#.......
+end
+clear: MINI T-SPIN SINGLE
+
+course
+title.en: Triple
+title.de: Triple
+phase
+text.en: Rest the flat T on the edge of the shaft and rotate clockwise. It jumps in.
+text.de: Lege das T flach auf die Kante des Schachts und drehe im Uhrzeigersinn.
+start
+##........
+#.........
+#.########
+#..#######
+#.########
+end
+queue: T
+target
+##........
+#.........
+#T########
+#TT#######
+#T########
+end
+clear: T-SPIN TRIPLE
+phase
+text.en: Build the roof with an upright Z, then spin the T in.
+text.de: Baue das Dach mit einem hochkanten Z, dann drehe das T hinein.
+start
+#.########
+#..#######
+#.########
+end
+queue: ZT
+target
+.Z........
+ZZ........
+Z.........
+#T########
+#TT#######
+#T########
+end
+clear: T-SPIN TRIPLE

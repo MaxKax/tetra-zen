@@ -1,0 +1,38 @@
+Tetra Zen is the block puzzle trainer for your phone. Learn techniques in interactive lessons, find your mistakes in replays and test yourself in Versus.
+
+No ads, no tracking, no notifications, no account.
+
+Training
+Learn by playing: movement, T-spins and the openers TKI, DT Cannon and Perfect Clear, also mirrored. First you place every piece on a marked spot, then you build the openers from memory. After a mistake the lesson rewinds and you try again right away.
+
+Replays
+Rounds in 40 Lines, Blitz, Marathon and Versus are recorded. Go through them piece by piece or at any speed, stop where it went wrong and play on from there yourself. Export and import replays as open JSON files.
+
+Replays from TETR.IO
+Import your .ttr and .ttrm files from 40 Lines, Blitz and Tetra League, go through them piece by piece and play on from any moment. Quick Play is not supported.
+
+Zen
+Play without an end and without pressure. Your level rises with every point, has no limit and is never lost. You choose the speed, and it always stays the same.
+
+Versus
+Play one on one against the computer in 10 levels, or against another Android device in your local network.
+
+Controls
+Play with touch gestures, a keyboard or a game controller and choose your own keys and buttons. Drop speed, gesture distances, DAS and ARR can be set precisely.
+
+Sound
+Quiet ambient music and soft sounds, each with its own volume.
+
+More modes
+- 40 Lines: clear 40 lines as fast as you can.
+- Blitz: score as much as possible in 2 minutes.
+- Marathon: 150 lines with rising speed.
+
+Rules
+SRS rotation with wall kicks, 7-bag, hold, lock delay, spins of all pieces, combos and back-to-back, with the scoring of TETR.IO.
+
+The app uses the network only while you look for or play a LAN game.
+
+Languages: English and German.
+
+Tetra Zen is free software under the GPL-3.0. It is an independent project and not connected to or endorsed by TETR.IO, any other game or its rights holders.

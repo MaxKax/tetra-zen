@@ -1,0 +1,115 @@
+id: pco
+group: opener
+title.en: Perfect Clear Opener
+title.de: Perfect Clear Opener
+
+text.en: A perfect clear empties the whole field and gives a large bonus. This opener stacks the first seven pieces into two blocks, four rows high, with a gap in the middle.
+text.de: Ein Perfect Clear leert das ganze Feld und gibt einen großen Bonus. Dieser Opener stapelt die ersten sieben Steine zu zwei Blöcken, vier Reihen hoch, mit einer Lücke in der Mitte.
+picture
+ZZ....JJLL
+TZZ...JOOL
+TTSS..JOOL
+TSS...IIII
+end
+text.en: The gap has room for exactly three pieces. Which ones fit depends on what comes next, so there are many endings. This lesson shows two of them.
+text.de: In die Lücke passen genau drei Steine. Welche das sind, hängt von den nächsten Steinen ab, deshalb gibt es viele Enden. Diese Lektion zeigt zwei davon.
+text.en: Rows disappear while you fill the gap. That is why each piece of the ending is its own phase here.
+text.de: Beim Füllen verschwinden schon Reihen. Darum ist hier jeder Stein des Endes eine eigene Phase.
+text.en: Some places are covered from above, and a hard drop cannot reach them. Stand the piece upright, soft drop it until it rests, and turn it only then. It slips under the edge.
+text.de: Manche Plätze sind von oben verdeckt, mit einem Hard Drop kommst du nicht hinein. Stelle den Stein hochkant, lass ihn mit Soft Drop bis zum Aufliegen sinken und drehe ihn erst dann. Er rutscht unter die Kante.
+source: https://www.four.lol/perfect-clears/opener
+source: https://harddrop.com/wiki/Perfect_Clear_Opener
+
+course
+title.en: Ending T, J, I
+title.de: Ende T, J, I
+mirrored.en: Ending T, L, I
+mirrored.de: Ende T, L, I
+phase
+text.en: Bag 1: two blocks, four columns stay open in the middle.
+text.de: Beutel 1: zwei Blöcke, in der Mitte bleibt die Lücke.
+queue: TILZOJS
+queue: IZLTOSJ
+target
+ZZ....JJLL
+TZZ...JOOL
+TTSS..JOOL
+TSS...IIII
+end
+phase
+text.en: Turn the T counterclockwise, soft drop it into the gap, then turn it back.
+text.de: T gegen den Uhrzeigersinn drehen, Soft Drop in die Lücke, dann zurückdrehen.
+mirrored.en: Turn the T clockwise, soft drop it into the gap, then turn it back.
+mirrored.de: T im Uhrzeigersinn drehen, Soft Drop in die Lücke, dann zurückdrehen.
+queue: T
+target
+##....####
+###...####
+####T.####
+###TTT####
+end
+phase
+text.en: The remaining rows have moved down.
+text.de: Die übrigen Reihen sind nachgerutscht.
+queue: J
+target
+##....####
+###JJJ####
+#####J####
+end
+clear: DOUBLE
+phase
+text.en: The last piece empties the field.
+text.de: Der letzte Stein leert das Feld.
+queue: I
+target
+##IIII####
+end
+clear: PERFECT CLEAR
+
+course
+title.en: Ending O, L, T
+title.de: Ende O, L, T
+mirrored.en: Ending O, J, T
+mirrored.de: Ende O, J, T
+phase
+text.en: Bag 1: two blocks, four columns stay open in the middle.
+text.de: Beutel 1: zwei Blöcke, in der Mitte bleibt die Lücke.
+queue: IJTOLZS
+queue: ISLZTJO
+target
+ZZ....JJLL
+TZZ...JOOL
+TTSS..JOOL
+TSS...IIII
+end
+phase
+text.en: Fill the gap from the bottom.
+text.de: Fülle die Lücke von unten.
+queue: O
+target
+##....####
+###...####
+####OO####
+###.OO####
+end
+clear: SINGLE
+phase
+text.en: The remaining rows have moved down.
+text.de: Die übrigen Reihen sind nachgerutscht.
+queue: L
+target
+##...L####
+###LLL####
+###.######
+end
+clear: SINGLE
+phase
+text.en: The last piece empties the field.
+text.de: Der letzte Stein leert das Feld.
+queue: T
+target
+##TTT#####
+###T######
+end
+clear: PERFECT CLEAR

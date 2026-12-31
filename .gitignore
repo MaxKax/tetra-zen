@@ -1,0 +1,6 @@
+app/build/
+*.jks
+*.keystore
+*.pw
+scripts/local.sh
+__pycache__/

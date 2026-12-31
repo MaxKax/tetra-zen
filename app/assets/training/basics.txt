@@ -1,0 +1,116 @@
+id: basics
+group: basics
+title.en: Movement
+title.de: Bewegen
+
+text.en: Know every way a piece can move: rotate, slide under overhangs, hold.
+text.de: Kenne alle Wege eines Steins: drehen, unter Überhänge schieben, Hold.
+text.en: Pieces rotate both ways. Pick the shorter one. Tap the right half of the screen for clockwise, the left half for counterclockwise. 180° turns a piece upside down at once.
+text.de: Steine drehen sich in beide Richtungen. Nimm den kürzeren Weg. Tippe rechts für den Uhrzeigersinn, links für die Gegenrichtung. 180° stellt einen Stein sofort auf den Kopf.
+picture
+###TTT####
+####T#####
+end
+text.en: A soft drop does not lock the piece. While it rests, you can still slide it into gaps that are closed from above.
+text.de: Ein Soft Drop setzt den Stein nicht fest. Solange er aufliegt, kannst du ihn noch in Lücken schieben, die von oben verdeckt sind.
+picture
+#####.....
+###IIII...
+end
+source: https://harddrop.com/wiki/SRS
+
+course
+title.en: Rotate
+title.de: Drehen
+phase
+text.en: Rotate the L counterclockwise, then drop it into the gap.
+text.de: Drehe das L gegen den Uhrzeigersinn und lass es in die Lücke fallen.
+start
+###..#####
+####.#####
+####.#####
+end
+queue: L
+target
+###LL#####
+####L#####
+####L#####
+end
+phase
+text.en: The J needs the other direction. Rotate it clockwise.
+text.de: Das J braucht die andere Richtung. Drehe es im Uhrzeigersinn.
+start
+####..####
+####.#####
+####.#####
+end
+queue: J
+target
+####JJ####
+####J#####
+####J#####
+end
+phase
+text.en: Turn the T upside down with a 180° rotation.
+text.de: Stelle das T mit einer Drehung um 180° auf den Kopf.
+start
+###...####
+####.#####
+end
+queue: T
+target
+###TTT####
+####T#####
+end
+
+course
+title.en: Slide under
+title.de: Einschieben
+phase
+text.en: Soft drop the I, slide it left under the overhang, then drop the L.
+text.de: I mit Soft Drop ablegen, nach links unter den Überhang schieben, dann das L.
+start
+#####.....
+###.......
+end
+queue: IL
+target
+#####....L
+###IIIILLL
+end
+clear: SINGLE
+
+course
+title.en: Hold
+title.de: Hold
+phase
+text.en: The I has to go first. Put the O into hold.
+text.de: Das I muss zuerst liegen. Lege das O ins Hold.
+start
+.#####....
+end
+queue: OI
+target
+......OO..
+......OO..
+.#####IIII
+end
+phase
+text.en: Save the I in hold until the L is placed.
+text.de: Hebe das I im Hold auf, bis das L liegt.
+start
+#########.
+#########.
+#########.
+#########.
+end
+queue: IL
+target
+LLL.......
+L.........
+#########I
+#########I
+#########I
+#########I
+end
+clear: QUAD

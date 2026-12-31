@@ -1,0 +1,2 @@
+- Einstellungen, Bestwerte, Zen-Level und Trainingsfortschritt beginnen mit dieser Version neu. Deine Replays bleiben
+- LAN-Spiele brauchen diese Version auf beiden Handys

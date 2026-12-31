@@ -1,0 +1,97 @@
+id: tki
+group: opener
+title.en: TKI
+title.de: TKI
+
+text.en: An opener is a planned start: you know where the first seven pieces go before the round begins. TKI needs an early I and gives a T-spin double with the very first T.
+text.de: Ein Opener ist ein geplanter Anfang: Du weißt schon vor der Runde, wohin die ersten sieben Steine kommen. TKI braucht ein frühes I und bringt schon mit dem ersten T einen T-Spin Double.
+picture
+...JJJ....
+L..ZZJS...
+LTTTZZSSOO
+LLTIIIISOO
+end
+text.en: The I lies flat in the middle and the Z on top of it forms the overhang. L goes to the left edge, S and O to the right. The J decides which variant you play.
+text.de: Das I liegt flach in der Mitte, das Z darauf bildet den Überhang. L kommt an den linken Rand, S und O nach rechts. Das J entscheidet über die Variante.
+text.en: Flat Top puts the J upside down on the Z and allows one T-spin double per bag after that. Castle Top puts it upright at the right edge and prepares a second double on the right side.
+text.de: Flat Top legt das J umgedreht auf das Z und erlaubt danach je Beutel einen weiteren T-Spin Double. Castle Top stellt es rechts an den Rand und bereitet dort den zweiten Double vor.
+source: https://www.four.lol/openers/tki
+
+course
+title.en: Flat Top
+title.de: Flat Top
+phase
+text.en: Bag 1: build the base, then T-spin double.
+text.de: Beutel 1: Grundform bauen, dann T-Spin Double.
+queue: IOLSZJT
+queue: IZLSOJT
+target
+...JJJ....
+L..ZZJS...
+LTTTZZSSOO
+LLTIIIISOO
+end
+clear: T-SPIN DOUBLE
+phase
+text.en: Bag 2: S and Z make the next slot on the left.
+text.de: Beutel 2: S und Z formen links den nächsten Schacht.
+mirrored.en: Bag 2: Z and S make the next slot on the right.
+mirrored.de: Beutel 2: Z und S formen rechts den nächsten Schacht.
+queue: ZSJOILT
+queue: OIZSJLT
+target
+...JJJ....
+...ZZJ...I
+STTTZZLLLI
+SST###LOOI
+#S.####OOI
+end
+clear: T-SPIN DOUBLE
+phase
+text.en: Bag 3: the same slot again.
+text.de: Beutel 3: noch einmal derselbe Schacht.
+queue: SLZIOJT
+queue: LISOZJT
+target
+...JJJ....
+...ZZJI...
+STTTZZILOO
+SST###ILOO
+.S.###ILL#
+##.#######
+end
+clear: T-SPIN DOUBLE
+
+course
+title.en: Castle Top
+title.de: Castle Top
+phase
+text.en: Bag 1: the J stands upright at the right edge.
+text.de: Beutel 1: Das J steht rechts am Rand.
+mirrored.en: Bag 1: the L stands upright at the left edge.
+mirrored.de: Beutel 1: Das L steht links am Rand.
+queue: ISOJZLT
+queue: IZOLSJT
+target
+.........J
+.........J
+L..ZZ.S.JJ
+LTTTZZSSOO
+LLTIIIISOO
+end
+clear: T-SPIN DOUBLE
+phase
+text.en: Bag 2: the Z makes the overhang on the right.
+text.de: Beutel 2: Das Z bildet rechts den Überhang.
+mirrored.en: Bag 2: the S makes the overhang on the left.
+mirrored.de: Beutel 2: Das S bildet links den Überhang.
+queue: ISJOLZT
+queue: JOLZIST
+target
+..LI.....Z
+LLLI....ZZ
+OOJIS...Z#
+OOJISSTTT#
+#JJ##S#T##
+end
+clear: T-SPIN DOUBLE

@@ -1,0 +1,73 @@
+id: dtcannon
+group: opener
+title.en: DT Cannon
+title.de: DT Cannon
+
+text.en: The DT Cannon fires a T-spin double and right after it a T-spin triple: five lines with two T pieces, plus the back-to-back bonus.
+text.de: Die DT Cannon feuert einen T-Spin Double und direkt danach einen T-Spin Triple ab: fünf Reihen mit zwei T, dazu der Back-to-Back-Bonus.
+picture
+....T.....
+...TTTI...
+....SSIZZ.
+OO.SSLIJZZ
+OO.LLLIJJJ
+end
+text.en: It works best when L and J come before S and Z. The first bag builds the base with one open column. The second bag puts a roof over it.
+text.de: Am besten klappt sie, wenn L und J vor S und Z kommen. Der erste Beutel baut die Grundform mit einer offenen Spalte. Der zweite setzt ein Dach darüber.
+picture
+..LL....SS
+...LZZ.SSI
+JJ.L#ZZOOI
+J..####OOI
+JTTT#####I
+##T#######
+##.#######
+end
+text.en: The first T clears two lines and leaves the shape for the triple. Place the next T there with the last wall kick, just like in the T-spin lesson.
+text.de: Das erste T räumt zwei Reihen und lässt genau die Form für den Triple übrig. Dort drehst du das nächste T mit dem letzten Wandkick hinein, wie in der T-Spin-Lektion.
+source: https://www.four.lol/methods/dt-cannon
+
+course
+title.en: DT Cannon
+title.de: DT Cannon
+phase
+text.en: Bag 1: the base. Keep the third column open.
+text.de: Beutel 1: die Grundform. Die dritte Spalte bleibt offen.
+mirrored.en: Bag 1: the base. Keep the third column from the right open.
+mirrored.de: Beutel 1: die Grundform. Die dritte Spalte von rechts bleibt offen.
+queue: LJSZTIO
+queue: LSJOTZI
+target
+....T.....
+...TTTI...
+....SSIZZ.
+OO.SSLIJZZ
+OO.LLLIJJJ
+end
+phase
+text.en: Bag 2: build the roof, then T-spin double.
+text.de: Beutel 2: das Dach bauen, dann T-Spin Double.
+queue: LZIOJST
+queue: OIZSJLT
+target
+..LL....SS
+...LZZ.SSI
+JJ.L#ZZOOI
+J..####OOI
+JTTT#####I
+##T#######
+##.#######
+end
+clear: T-SPIN DOUBLE
+phase
+text.en: The next T: T-spin triple.
+text.de: Das nächste T: T-Spin Triple.
+queue: T
+target
+..##....##
+...###.###
+##T#######
+#TT#######
+##T#######
+end
+clear: T-SPIN TRIPLE

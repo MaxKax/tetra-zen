@@ -1,0 +1,38 @@
+Tetra Zen ist der Blockpuzzle-Trainer fürs Handy. Lerne Techniken in interaktiven Lektionen, finde deine Fehler in Replays und miss dich im Versus-Modus.
+
+Keine Werbung, kein Tracking, keine Benachrichtigungen, kein Konto.
+
+Training
+Lerne beim Spielen: Bewegungen, T-Spins und die Opener TKI, DT Cannon und Perfect Clear, auch gespiegelt. Zuerst legst du jeden Stein auf einen markierten Platz, Opener baust du danach aus dem Kopf. Nach einem Fehler spult die Lektion zurück und du versuchst es sofort noch einmal.
+
+Replays
+Runden in 40 Lines, Blitz, Marathon und Versus werden aufgezeichnet. Geh sie Stein für Stein oder in jedem Tempo durch, halte an der entscheidenden Stelle an und spiele ab dort selbst weiter. Exportiere und importiere Replays als offene JSON-Dateien.
+
+Replays aus TETR.IO
+Importiere deine .ttr- und .ttrm-Dateien aus 40 Lines, Blitz und Tetra League, geh sie Stein für Stein durch und spiele ab jeder Stelle selbst weiter. Quick Play wird nicht unterstützt.
+
+Zen
+Spiele ohne Ende und ohne Druck. Dein Level steigt mit jedem Punkt, hat keine Obergrenze und geht nie verloren. Das Tempo stellst du selbst ein, es bleibt immer gleich.
+
+Versus
+Spiele eins gegen eins gegen den Computer in 10 Stufen oder gegen ein anderes Android-Gerät in deinem lokalen Netz.
+
+Steuerung
+Spiele mit Gesten, Tastatur oder Controller und belege Tasten und Knöpfe, wie du willst. Falltempo, Gestenwege, DAS und ARR lassen sich genau einstellen.
+
+Klang
+Leise Ambient-Musik und sanfte Geräusche, jeweils mit eigener Lautstärke.
+
+Weitere Modi
+- 40 Lines: 40 Reihen so schnell wie möglich.
+- Blitz: möglichst viele Punkte in 2 Minuten.
+- Marathon: 150 Reihen mit steigendem Tempo.
+
+Regeln
+SRS-Drehung mit Wandkicks, 7er-Beutel, Hold, Lock Delay, Spins mit allen Steinen, Combos und Back-to-Back, mit der Wertung von TETR.IO.
+
+Die App nutzt das Netz nur, während du ein LAN-Spiel suchst oder spielst.
+
+Sprachen: Deutsch und Englisch.
+
+Tetra Zen ist freie Software unter der GPL-3.0. Es ist ein unabhängiges Projekt und steht in keiner Verbindung zu TETR.IO, anderen Spielen oder deren Rechteinhabern.
