@@ -1,1 +1,2 @@
 - The HOLD and 180° buttons are bigger and sit a bit higher
+- Hard drop needs a slightly longer and faster swipe by default

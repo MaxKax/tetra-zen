@@ -55,8 +55,8 @@ public final class Settings {
         e.softDrop = p.number("softDrop", 15);
         e.sensitivity = p.number("sensitivity", 100);
         e.softDistance = p.number("softDistance", 24);
-        e.hardDistance = p.number("hardDistance", 32);
-        e.hardSpeed = p.number("hardSpeed", 1200);
+        e.hardDistance = p.number("hardDistance", 42);
+        e.hardSpeed = p.number("hardSpeed", 1400);
         e.arrows = p.flag("arrows", false);
         e.das = p.number("das", 167);
         e.arr = p.number("arr", 33);

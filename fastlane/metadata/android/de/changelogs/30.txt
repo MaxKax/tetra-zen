@@ -1,1 +1,2 @@
 - Die Knöpfe HOLD und 180° sind größer und sitzen etwas höher
+- Der Hard Drop braucht als Standard einen etwas längeren und schnelleren Zug
