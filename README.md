@@ -14,7 +14,7 @@ Every "block puzzle" I tried on Android had something that bugged me: ads, alway
 </p>
 
 - Lessons for movement, T-spins and openers. First you put each piece on its mark, then you build the opener from memory, mirrored too if you like
-- Replays of your rounds that you can step through and take over at any point. `.ttr` and `.ttrm` files from TETR.IO work as well, except Quick Play
+- Replays of your rounds that you can step through and take over at any point. `.ttr` and `.ttrm` files from TETR.IO work as well
 - Zen without an end, 40 Lines, Blitz, Marathon, and Versus against a bot with 10 levels
 - Touch, keyboard or controller, with your own keys, DAS and ARR
 - No ads, no tracking, no account. The network is only used for LAN games
